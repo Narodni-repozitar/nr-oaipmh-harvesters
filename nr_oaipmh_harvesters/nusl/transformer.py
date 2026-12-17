@@ -1589,6 +1589,7 @@ NUSL_ID_TO_SLUG_MAPPING = {
     "nfa": "gr8c",
     "nulk": "v0rv",
     "nuv": "wbhz",
+    "obecna": "generic",
     "orientalni_ustav": "r68a",
     "oseva": "5vxr",
     "ostravska_univerzita": "j61g",
